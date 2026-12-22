@@ -54,7 +54,7 @@ jobs:
 
     steps:
       - name: Rebase open translation PRs
-        uses: QuantEcon/action-translation@fix/495-rebase-source-repo
+        uses: QuantEcon/action-translation@test/pr4-pr5-bibliography
         with:
           mode: rebase
           docs-folder: '.'
