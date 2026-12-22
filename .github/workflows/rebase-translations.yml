@@ -52,7 +52,7 @@ jobs:
 
     steps:
       - name: Rebase open translation PRs
-        uses: QuantEcon/action-translation@fix/478-rebase-reads-fail-loudly
+        uses: QuantEcon/action-translation@fix/276-rebase-premise
         with:
           mode: rebase
           docs-folder: '.'
