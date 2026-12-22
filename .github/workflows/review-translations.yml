@@ -44,7 +44,7 @@ jobs:
         with:
           fetch-depth: 2
 
-      - uses: QuantEcon/action-translation@fix/276-rebase-premise
+      - uses: QuantEcon/action-translation@fix/495-rebase-source-repo
         with:
           mode: review
           source-repo: 'QuantEcon/test-translation-sync'
