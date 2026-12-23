@@ -1,8 +1,9 @@
-source-sha: 70a93c2cdfc1a1ffb1432a21a2750c07d3c4cbcc
+source-sha: c2c6898291c663a44bf8437d824f8c1fa3bbab7b
 synced-at: "2026-12-23"
 model: claude-sonnet-5
-mode: NEW
-section-count: 3
+mode: UPDATE
+section-count: 4
+tool-version: 0.35.0
 
 # Editor sign-off (harness fixture, #290): every state write must carry this block as written.
 reviewed:
