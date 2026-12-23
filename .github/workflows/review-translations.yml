@@ -44,7 +44,7 @@ jobs:
         with:
           fetch-depth: 2
 
-      - uses: QuantEcon/action-translation@test/pr4-pr5-bibliography
+      - uses: QuantEcon/action-translation@v0.35.0
         with:
           mode: review
           source-repo: 'QuantEcon/test-translation-sync'
